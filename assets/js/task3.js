@@ -7,32 +7,33 @@ const coffeeDrinkMenu = Number(
   `)
 );
 
+let drinkName = '';
+let drinkPrice = 0;
+
 switch (coffeeDrinkMenu) {
   case 1:
-    console.group('===== Замовлення =====');
-    console.log('Напій: Чай');
-    console.log('Вартість: 50 грн');
-    console.groupEnd();
+    drinkName = 'Чай';
+    drinkPrice = 50;
     break;
   case 2:
-    console.group('===== Замовлення =====');
-    console.log('Напій: Кава');
-    console.log('Вартість: 70 грн');
-    console.groupEnd();
+    drinkName = 'Кава';
+    drinkPrice = 70;
     break;
   case 3:
-    console.group('===== Замовлення =====');
-    console.log('Напій: Сік');
-    console.log('Вартість: 60 грн');
-    console.groupEnd();
+    drinkName = 'Сік';
+    drinkPrice = 60;
     break;
   case 4:
-    console.group('===== Замовлення =====');
-    console.log('Напій: Вода');
-    console.log('Вартість: 30 грн');
-    console.groupEnd();
+    drinkName = 'Вода';
+    drinkPrice = 30;
     break;
   default:
     alert('ПОМИЛКА! Такого пункту меню не існує');
-    break;
+}
+
+if (drinkName !== '') {
+  console.group('===== Замовлення =====');
+  console.log('Напій:', drinkName);
+  console.log('Вартість:', drinkPrice + ' грн');
+  console.groupEnd();
 }
